@@ -1,11 +1,11 @@
 module github.com/dmachard/go-dnstap-generator
 
-go 1.25.0
+go 1.26.0
 
 require (
 	github.com/dmachard/go-dnstap-protobuf v1.4.1
-	github.com/dmachard/go-framestream v1.8.1
-	github.com/miekg/dns v1.1.73
+	github.com/dmachard/go-framestream v1.8.2
+	github.com/miekg/dns v1.1.74
 	google.golang.org/protobuf v1.36.12
 )
 
@@ -13,6 +13,6 @@ require (
 	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/pierrec/lz4/v4 v4.1.15 // indirect
 	github.com/segmentio/kafka-go v0.4.51 // indirect
-	golang.org/x/net v0.57.0 // indirect
-	golang.org/x/sys v0.47.0 // indirect
+	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
 )
